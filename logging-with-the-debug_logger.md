@@ -20,7 +20,7 @@
 *    if (LIFE_SETTINGS(getNumber,"player_ExtDebugTerm") isEqualTo 1) then {
 *            []remoteExec ["log_fnc_logger",RANY]
 *     }else{
-*             ``[]remoteExec ["log_fnc_logger",RANY]
+*             []remoteExec ["log_fnc_logger",RANY]
 *   };
 * };
 
