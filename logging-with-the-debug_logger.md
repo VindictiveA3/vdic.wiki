@@ -16,10 +16,10 @@
 *         5 - Purple
 *         6 - Cyan
 * use this statement so we can turn it on and off if we want to.
-*  if (LIFE_SETTINGS(getNumber,"player_ExtDebugLog") isEqualTo 1) then {
-*         if (LIFE_SETTINGS(getNumber,"player_ExtDebugTerm") isEqualTo 1) then {
-*        }else{
-*        };
-* * };
-* Format of the code to send
-*  [_var,0,true] remoteExec ["log_fnc_logger",RANY];
+*if (LIFE_SETTINGS(getNumber,"player_ExtDebugLog") isEqualTo 1) then {
+    if (LIFE_SETTINGS(getNumber,"player_ExtDebugTerm") isEqualTo 1) then {
+            []remoteExec ["log_fnc_logger",RANY]
+   }else{
+            []remoteExec ["log_fnc_logger",RANY]
+   };
+};
